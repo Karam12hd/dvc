@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dvc Lua Cleaner — أداة استرجاع الأكواد المشفّرة، مثبت Windows" />
+    <title>Dvc Lua Cleaner — لوا كلينر</title>
+    <link rel="icon" href="assets/logo-mark.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page-home">
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+    <div class="bg-orbs" aria-hidden="true">
+      <span class="orb orb-a"></span>
+      <span class="orb orb-b"></span>
+      <span class="orb orb-c"></span>
+      <span class="orb orb-gold"></span>
+    </div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+      <div class="logo">
+        <span class="logo-mark" aria-hidden="true"
+          ><img src="assets/logo-mark.png" alt="" width="44" height="44" decoding="async"
+        /></span>
+        <div class="logo-stack">
+          <span class="logo-text">Dvc Lua Cleaner</span>
+        </div>
+      </div>
+      <nav class="nav" aria-label="رئيسي">
+        <a href="#download">تحميل</a>
+        <a href="founders.html">المؤسسون</a>
+        <a href="#trust">الثقة</a>
+        <a href="#features">الميزات</a>
+        <a href="#showcase">لمحة</a>
+        <a href="#how">الاستخدام</a>
+        <a href="#faq">الأسئلة</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <p class="eyebrow reveal" data-reveal>
+          <span class="eyebrow-dot"></span>
+          مثبت Windows — تحميل مباشر
+        </p>
+        <h1 class="hero-title reveal" data-reveal>
+          <span class="gradient-text">Dvc Lua Cleaner</span>
+          <span class="hero-title-rest">تحميل بأسلوب فخم وواضح</span>
+        </h1>
+        <p class="lead reveal" data-reveal>
+          <strong>أداة استرجاع الأكواد المشفّرة</strong> ضمن Dvc Lua Cleaner — مثبت واحد يجمع المكونات في ملف
+          واحد. شغّل المعالج واتبع الخطوات؛ أداء نظيف على سطح مكتب Windows.
+        </p>
+
+        <figure class="app-banner reveal" data-reveal>
+          <img
+            src="assets/dvc-cleaner-banner.png"
+            alt="DVC CLEANER — BY CLEAN — iRfx &amp; iRex"
+            width="1200"
+            height="675"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+
+        <div class="lux-panel reveal" data-reveal>
+          <div class="lux-panel-inner">
+            <p class="lux-quote">«كل شيء جاهز — حمّل، ثبّت، وابدأ.»</p>
+            <div class="lux-meta">
+              <span class="lux-chip">مثبت موحّد</span>
+              <span class="lux-chip lux-chip-gold">إحساس VIP</span>
+              <span class="lux-chip">Windows فقط</span>
+            </div>
+          </div>
+        </div>
+
+        <p id="download-locked-msg" class="download-locked-msg reveal" data-reveal hidden>
+          التحميل الرئيسي مغلق حالياً في إعدادات الموقع.
+        </p>
+
+        <div class="hero-actions reveal" data-reveal id="download">
+          <a
+            class="btn btn-primary shine"
+            id="btn-download"
+            href="../DvcCleanerSetup.exe"
+            download="DvcCleanerSetup.exe"
+          >
+            <span class="btn-glow" aria-hidden="true"></span>
+            <span class="btn-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M12 4v12m0 0l4-4m-4 4l-4-4M6 20h12"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="btn-label">تحميل الأداة</span>
+          </a>
+          <button type="button" class="btn btn-ghost" id="btn-copy-link">نسخ رابط التحميل</button>
+        </div>
+        <div id="extra-downloads-wrap" class="extra-downloads-wrap reveal" data-reveal hidden></div>
+        <div id="download-staff-wrap" class="download-staff-wrap reveal" data-reveal hidden></div>
+        <p class="hint reveal" data-reveal id="download-hint"></p>
+      </section>
+
+      <section class="trust" id="trust">
+        <h2 class="section-title section-title-bar reveal" data-reveal>ليش تثق؟</h2>
+        <div class="trust-grid">
+          <div class="trust-card reveal" data-reveal>
+            <span class="trust-ico" aria-hidden="true">◇</span>
+            <h3>ملف واحد</h3>
+            <p>المثبت يلفّ المكونات؛ ما تحتاج تفك ضغط ولا تلحق ملفات مبعثرة.</p>
+          </div>
+          <div class="trust-card reveal" data-reveal>
+            <span class="trust-ico" aria-hidden="true">✦</span>
+            <h3>مسار واضح</h3>
+            <p>المعالج يوجّهك خطوة بخطوة — مناسب حتى لو أول مرة تثبت أداة.</p>
+          </div>
+          <div class="trust-card reveal" data-reveal>
+            <span class="trust-ico" aria-hidden="true">◎</span>
+            <h3>مظهر راقي</h3>
+            <p>الموقع مصمم بروح «خنفشاري»: زجاج، تباين فاتح، وحركة ناعمة.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <h2 class="section-title section-title-bar reveal" data-reveal>أبرز الميزات</h2>
+        <div class="bento">
+          <article class="bento-card bento-wide reveal" data-reveal>
+            <div class="bento-badge">أساسي</div>
+            <h3>تثبيت منظم</h3>
+            <p>
+              بعد اكتمال التثبيت تلتقط الاختصار أو المجلد حسب خيارات المعالج — جاهز للعمل مع هيكل
+              <strong>Input</strong> عندما يوفّره المثبت.
+            </p>
+          </article>
+          <article class="bento-card reveal" data-reveal>
+            <h3>سرعة</h3>
+            <p>تحميل مباشر من الصفحة دون تعقيد إضافي.</p>
+          </article>
+          <article class="bento-card reveal" data-reveal>
+            <h3>مرونة</h3>
+            <p>تحكم لاحق بالأيقونة أو الملفات عند الحاجة بأدواتك المعتادة.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase" id="showcase">
+        <h2 class="section-title section-title-bar reveal" data-reveal>لمحة بصرية</h2>
+        <div class="showcase-frame reveal" data-reveal>
+          <div class="showcase-chrome">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-lines">
+              <span class="line line-gold"></span>
+              <span class="line"></span>
+              <span class="line"></span>
+              <span class="line short"></span>
+            </div>
+            <div class="showcase-glow-block">
+              <p class="showcase-kicker">Dvc Lua Cleaner</p>
+              <p class="showcase-sub">واجهة تحميل — طبقة زجاجية + تدرجات فخمة</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cards" id="how">
+        <h2 class="section-title section-title-bar reveal" data-reveal>طريقة الاستخدام</h2>
+        <div class="cards-grid">
+          <article class="card reveal" data-reveal>
+            <span class="card-step">١</span>
+            <h2>حمّل وشغّل</h2>
+            <p>
+              نزّل <strong>ملف التثبيت</strong> ثم شغّله. وافق على أي تنبيه أمان من المتصفح أو Windows إن
+              ظهر — طبيعي للملفات غير الموقّعة أحياناً.
+            </p>
+          </article>
+          <article class="card reveal" data-reveal>
+            <span class="card-step">٢</span>
+            <h2>أكمل المعالج</h2>
+            <p>
+              اتبع الخطوات حتى النهاية؛ سيتم نقل الملفات تلقائياً إلى المسار الذي يحدده المثبت
+              (سطح المكتب أو غيره).
+            </p>
+          </article>
+          <article class="card reveal" data-reveal>
+            <span class="card-step">٣</span>
+            <h2>تجهيز إضافي</h2>
+            <p>
+              إن رغبت بتعديل أيقونة الـ exe لاحقاً يمكن استخدام
+              <strong>Resource Hacker</strong> عند توفره — خطوة اختيارية وليست إلزامية.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <h2 class="section-title section-title-bar reveal" data-reveal>أسئلة سريعة</h2>
+        <div class="faq-list">
+          <details class="faq-item reveal" data-reveal>
+            <summary>ليش التحميل ما يشتغل من المتصفح؟</summary>
+            <p>
+              إذا فتحت الموقع مباشرة من القرص (<code>file://</code>) قد يمنع المتصفح التحميل. افتح الموقع
+              عبر خادم محلي بسيط أو انسخ <strong>ملف التثبيت</strong> يدوياً من مجلد المشروع.
+            </p>
+          </details>
+          <details class="faq-item reveal" data-reveal>
+            <summary>هل المثبت يحتوي كل المطلوب؟</summary>
+            <p>
+              نعم — الهدف أن يكون ملف التثبيت حزمة رئيسية واحدة؛ بقية الملفات تُنسخ أثناء التثبيت حسب
+              تصميم المثبت.
+            </p>
+          </details>
+          <details class="faq-item reveal" data-reveal>
+            <summary>هل يدعم Mac أو Linux؟</summary>
+            <p>لا — الأداة مخصصة لـ <strong>Windows</strong> حالياً.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="cta-strip reveal" data-reveal id="cta">
+        <div class="cta-inner">
+          <div>
+            <p class="cta-eyebrow">جاهز؟</p>
+            <p class="cta-title">نزّل المثبت وخلي جهازك ينظّم شغله</p>
+          </div>
+          <a class="btn btn-primary shine btn-cta" href="#download">
+            <span class="btn-glow" aria-hidden="true"></span>
+            ارتقِ للتحميل
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid reveal" data-reveal>
+        <div class="footer-col">
+          <p class="footer-brand">Dvc Lua Cleaner</p>
+          <p class="footer-desc">تجربة تحميل فخمة — زجاج، تباين فاتح، وحركة ناعمة.</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">روابط</p>
+          <a href="#download">تحميل</a>
+          <a href="founders.html">المؤسسون</a>
+          <a href="#faq">الأسئلة</a>
+          <a href="#how">الاستخدام</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">تنبيه</p>
+          <p class="footer-small">حمّل من مصدرك الموثوق. راجع إعدادات الأمان على جهازك.</p>
+        </div>
+      </div>
+      <p class="footer-copy">© Dvc Lua Cleaner</p>
+    </footer>
+
+    <a class="fab-download shine" href="#download" aria-label="الانتقال لتحميل المثبت">
+      <span class="btn-glow" aria-hidden="true"></span>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M12 5v10m0 0l3.5-3.5M12 15L8.5 11.5M7 19h10"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </a>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="config-loader.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

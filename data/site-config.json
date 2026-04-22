@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "downloadMain": {
+    "enabled": true,
+    "url": "../DvcCleanerSetup.exe",
+    "label": "تحميل الأداة",
+    "filename": "DvcCleanerSetup.exe"
+  },
+  "extraLinks": [],
+  "founders": [
+    {
+      "id": "f1",
+      "name": "iRfx",
+      "discordUrl": "https://discord.com/users/",
+      "avatarUrl": ""
+    },
+    {
+      "id": "f2",
+      "name": "iRex",
+      "discordUrl": "https://discord.com/users/",
+      "avatarUrl": ""
+    }
+  ],
+  "downloadStaff": []
+}
